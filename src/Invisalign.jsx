@@ -9,6 +9,7 @@ import pricingImage from './assets/invisalign-pricing.jpg'
 import plansBackground from './assets/invisalign-plans-bg.png'
 import consultationBackground from './assets/invisalign-consultation-bg.png'
 import benefitsImage from './assets/invisalign-benefits.png'
+import { sitePath } from './sitePath.js'
 
 const locations = [
   { city: 'Bengaluru', phone: '9994840000', address: '1st Floor, No.36, TVS Signal, above Titan World, 6th Block, Koramangala, Bengaluru, Karnataka 560034', map: 'https://maps.app.goo.gl/uHH5w6Tuhqf99D3X6' },
@@ -39,9 +40,9 @@ function InvisalignFooter() {
     <footer className="invisalign-footer">
       <div className="invisalign-footer-main">
         <div className="invisalign-footer-brands">
-          <a href="/" aria-label="Dr. Kishor’s Dentistry home"><img src={footerDentistryLogo} alt="Dr. Kishor’s Dentistry" /></a>
+          <a href={sitePath('/')} aria-label="Dr. Kishor’s Dentistry home"><img src={footerDentistryLogo} alt="Dr. Kishor’s Dentistry" /></a>
           <span aria-hidden="true" />
-          <a href="/kids-zone/" aria-label="Kids Zone"><img src={footerKidsZoneLogo} alt="Dr. Kishor’s Kids Zone" /></a>
+          <a href={sitePath('/kids-zone/')} aria-label="Kids Zone"><img src={footerKidsZoneLogo} alt="Dr. Kishor’s Kids Zone" /></a>
         </div>
         <div className="invisalign-footer-clinics">
           {locations.map(({ city, phone, address, map }) => (
@@ -56,7 +57,7 @@ function InvisalignFooter() {
         <div className="invisalign-footer-links">
           <section>
             <h2>QUICK LINKS</h2>
-            <a href="/">Home</a><a href="/#services">Services</a><a href="/#testimonials">Testimonials</a><a href="/contact/">Contact Us</a>
+            <a href={sitePath('/')}>Home</a><a href={sitePath('/#services')}>Services</a><a href={sitePath('/#testimonials')}>Testimonials</a><a href={sitePath('/contact/')}>Contact Us</a>
           </section>
           <section>
             <h2>OPENING HOURS</h2>
@@ -108,7 +109,7 @@ function Invisalign() {
 
   function goToContact(event) {
     event.preventDefault()
-    window.location.assign('/contact/')
+    window.location.assign(sitePath('/contact/'))
   }
 
   return (
@@ -146,7 +147,7 @@ function Invisalign() {
           <h2>Invisible Aligner Price in India</h2>
           <p>The cost of invisible aligner treatment in India varies widely due to the availability of numerous aligner brands—both international and Indian. While several systems like ClearBite, ClearPath, Spark, Precision Aligners, and ClearCorrect are available, Invisalign® remains the world’s most recognized and original aligner system.</p>
           <p>Because treatment planning, number of aligners, and duration differ for each case, the price of Invisalign treatment in India typically ranges between <strong>₹75,000 and ₹3,25,000</strong>, depending on the complexity of correction and the selected Invisalign plan.</p>
-          <a className="invisalign-primary-button" href="/contact/">Book Appointment</a>
+          <a className="invisalign-primary-button" href={sitePath('/contact/')}>Book Appointment</a>
         </div>
       </section>
 
@@ -165,7 +166,7 @@ function Invisalign() {
         </div>
         <div className="invisalign-discover">
           <h2>Discover the Best Invisalign Plan for You</h2>
-          <a href="/contact/">Reach us Now <span aria-hidden="true">→</span></a>
+          <a href={sitePath('/contact/')}>Reach us Now <span aria-hidden="true">→</span></a>
         </div>
       </section>
 

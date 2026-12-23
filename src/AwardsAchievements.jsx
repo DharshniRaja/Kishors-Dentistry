@@ -19,6 +19,7 @@ import provider2023 from './assets/invisalign-provider-2023.png'
 import provider2024 from './assets/invisalign-provider-2024.png'
 import provider2025 from './assets/invisalign-provider-2025.png'
 import useCircularSlider from './useCircularSlider'
+import { sitePath } from './sitePath.js'
 
 const currentYear = new Date().getFullYear()
 
@@ -81,9 +82,9 @@ function AwardsFooter({ year }) {
     <footer className="awards-footer">
       <div className="awards-footer-main">
         <div className="awards-footer-brands">
-          <a href="/" aria-label="Dr. Kishor’s Dentistry home"><img src={footerDentistryLogo} alt="Dr. Kishor’s Dentistry" /></a>
+          <a href={sitePath('/')} aria-label="Dr. Kishor’s Dentistry home"><img src={footerDentistryLogo} alt="Dr. Kishor’s Dentistry" /></a>
           <span aria-hidden="true" />
-          <a href="/kids-zone/" aria-label="Kids Zone"><img src={footerKidsZoneLogo} alt="Dr. Kishor’s Kids Zone" /></a>
+          <a href={sitePath('/kids-zone/')} aria-label="Kids Zone"><img src={footerKidsZoneLogo} alt="Dr. Kishor’s Kids Zone" /></a>
         </div>
         <div className="awards-footer-clinics">
           {footerClinics.map(({ city, address, phone, map }) => (
@@ -99,14 +100,14 @@ function AwardsFooter({ year }) {
           <section aria-labelledby="awards-footer-links-heading">
             <h2 id="awards-footer-links-heading">QUICK LINKS</h2>
             <ul>
-              <li><a href="/">Home</a></li>
-              <li><a href="/#about">About Us</a></li>
-              <li><a href="/#services">Services</a></li>
+              <li><a href={sitePath('/')}>Home</a></li>
+              <li><a href={sitePath('/#about')}>About Us</a></li>
+              <li><a href={sitePath('/#services')}>Services</a></li>
               <li><a href="https://kishorsdentistry.com/blogs/">Blogs</a></li>
-              <li><a href="/#testimonials">Testimonials</a></li>
+              <li><a href={sitePath('/#testimonials')}>Testimonials</a></li>
               <li><a href="https://kishorsdentistry.com/gallery/">Gallery</a></li>
-              <li><a href="/contact/">Contact Us</a></li>
-              <li><a href="/awards-achievements/">Awards &amp; Achievements</a></li>
+              <li><a href={sitePath('/contact/')}>Contact Us</a></li>
+              <li><a href={sitePath('/awards-achievements/')}>Awards &amp; Achievements</a></li>
             </ul>
           </section>
           <section>
@@ -189,7 +190,7 @@ function AwardsAchievements() {
             <h2>Lifetime Achievement Award</h2>
             <p>Dr. Kishor Kumar, Founder of Dr. Kishor’s Dentistry, stands as the first and only orthodontist in India to be honored with the Lifetime Achievement Award in a Tier-2 city by Align Technology Inc., in recognition of his extraordinary accomplishment in delivering the highest number of Invisalign treatments.</p>
             <p>He has been distinguished as India’s No. 1 Diamond Invisalign Provider for 2022, 2023, 2024, and 2025, a remarkable distinction earned entirely through in-house excellence, without sourcing a single case from external clinics or centers for the past seven consecutive years. Dr. Kishor Kumar continues to set the benchmark and lead the Invisalign landscape in India with unmatched precision, volume, and clinical mastery.</p>
-            <a href="/invisalign/">Know More <span aria-hidden="true">→</span></a>
+            <a href={sitePath('/invisalign/')}>Know More <span aria-hidden="true">→</span></a>
           </div>
           <img src={lifetimeAward} alt="Lifetime Achievement Award presented by Align Technology to Dr. Kishor Kumar" loading="lazy" />
         </div>
@@ -256,7 +257,7 @@ function AwardsAchievements() {
           <div className="awards-clinic-heading">
             <p>Best Dental Clinic</p>
             <h2>Ranked the number 1 and best dental clinic by the Ministry of Health</h2>
-            <a href="/#about">Discover our clinics <span aria-hidden="true">→</span></a>
+            <a href={sitePath('/#about')}>Discover our clinics <span aria-hidden="true">→</span></a>
           </div>
           <img src={newspaperArticle} alt="Press coverage of Dr. Kishor’s Dentistry" loading="lazy" />
           <img src={awardPresentation} alt="Award presentation recognizing Dr. Kishor’s Dentistry" loading="lazy" />

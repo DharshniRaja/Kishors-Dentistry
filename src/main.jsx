@@ -9,8 +9,10 @@ import Invisalign from './Invisalign.jsx'
 import AwardsAchievements from './AwardsAchievements.jsx'
 import Contact from './Contact.jsx'
 import Chatbot from './Chatbot.jsx'
+import { getSitePathname } from './sitePath.js'
 
-const pathname = window.location.pathname.replace(/\/+$/, '') || '/'
+const route = new URLSearchParams(window.location.search).get('route')
+const pathname = route ? `/${route}` : getSitePathname()
 
 let Page = App
 

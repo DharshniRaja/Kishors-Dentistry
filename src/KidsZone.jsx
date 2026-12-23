@@ -10,6 +10,7 @@ import habitCorrection from './assets/kids-habit-correction.png'
 import heroBanner from './assets/kids-hero-banner.png'
 import clinicBackground from './assets/kids-clinic-background.jpg'
 import technologyBackground from './assets/kids-technology-background.jpg'
+import { sitePath } from './sitePath.js'
 
 const treatments = [
   ['Routine Dental Checkups', 'Monitor oral growth and detect concerns early with regular visits.'],
@@ -81,9 +82,9 @@ function KidsFooter() {
     <footer className="site-footer kids-footer">
       <div className="footer-main">
         <div className="footer-brand-row">
-          <a href="/" aria-label="Dr. Kishor’s Dentistry home"><img src={footerDentistryLogo} alt="Dr. Kishor’s Dentistry" /></a>
+          <a href={sitePath('/')} aria-label="Dr. Kishor’s Dentistry home"><img src={footerDentistryLogo} alt="Dr. Kishor’s Dentistry" /></a>
           <span className="footer-brand-divider" aria-hidden="true" />
-          <a href="/kids-zone/" aria-label="Kids Zone"><img src={footerKidsZoneLogo} alt="Dr. Kishor’s Kids Zone" /></a>
+          <a href={sitePath('/kids-zone/')} aria-label="Kids Zone"><img src={footerKidsZoneLogo} alt="Dr. Kishor’s Kids Zone" /></a>
         </div>
         <div className="footer-clinics">
           {clinics.map(({ city, address, phone, map }) => (
@@ -98,7 +99,7 @@ function KidsFooter() {
         <div className="kids-footer-details">
           <section>
             <h2>QUICK LINKS</h2>
-            <a href="/">Home</a><a href="/#services">Services</a><a href="/#testimonials">Testimonials</a><a href="/contact/">Contact Us</a>
+            <a href={sitePath('/')}>Home</a><a href={sitePath('/#services')}>Services</a><a href={sitePath('/#testimonials')}>Testimonials</a><a href={sitePath('/contact/')}>Contact Us</a>
           </section>
           <section>
             <h2>OPENING HOURS</h2>
@@ -157,7 +158,7 @@ function KidsZone() {
               Dentists
             </h1>
             <p>Whether it’s a first check-up, teeth cleaning, or gap management for baby teeth, Dr. Kishor’s Dentistry handles it all with a gentle touch.</p>
-            <a className="kids-cta" href="/contact/">Book an Appointment <span aria-hidden="true">↗</span></a>
+            <a className="kids-cta" href={sitePath('/contact/')}>Book an Appointment <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </section>
@@ -215,7 +216,7 @@ function KidsZone() {
           <h2>Looking for a Dental Clinic Near Me?</h2>
           <p>Looking for trusted pediatric dental care near you? Visit your nearest Dr. Kishor’s Dentistry clinic in Bengaluru, Chennai, Coimbatore, or Tiruppur for compassionate, child-friendly dental care delivered by experienced pediatric dentists.</p>
           <p className="kids-hours">Opening Hours : 9.30 am – 8pm (All Days)</p>
-          <a className="kids-nearby-button" href="/contact/">Book Your Appointment Today <span aria-hidden="true">→</span></a>
+          <a className="kids-nearby-button" href={sitePath('/contact/')}>Book Your Appointment Today <span aria-hidden="true">→</span></a>
         </div>
       </section>
 

@@ -2,6 +2,7 @@ import AboutDropdown from './AboutDropdown'
 import ServicesDropdown from './ServicesDropdown'
 import kidsZoneLogo from './assets/kids-zone-logo.png'
 import kishorsLogo from './assets/kishors-logo.png'
+import { getSitePathname, sitePath } from './sitePath.js'
 import './SiteHeader.css'
 
 const clinicContacts = [
@@ -12,8 +13,8 @@ const clinicContacts = [
 ]
 
 function SiteHeader() {
-  const isHomePage = window.location.pathname === '/'
-  const currentPath = window.location.pathname.replace(/\/+$/, '') || '/'
+  const currentPath = getSitePathname()
+  const isHomePage = currentPath === '/'
 
   return (
     <header className="site-parent-header">
@@ -29,27 +30,27 @@ function SiteHeader() {
             </a>
           ))}
         </div>
-        <a className="site-parent-appointment" href="/contact/">
+        <a className="site-parent-appointment" href={sitePath('/contact/')}>
           <span>Book an</span>
           <span>Appointment</span>
         </a>
       </div>
 
       <nav className="site-parent-navigation" aria-label="Main navigation">
-        <a className="site-parent-brand" href="/" aria-label="Dr. Kishor’s Dentistry home">
+        <a className="site-parent-brand" href={sitePath('/')} aria-label="Dr. Kishor’s Dentistry home">
           <img src={kishorsLogo} alt="Dr. Kishor’s Dentistry" />
         </a>
         <div className="site-parent-nav-links">
-          <a href="/" aria-current={isHomePage ? 'page' : undefined}>Home</a>
-          <a href="/kids-zone/" aria-current={currentPath === '/kids-zone' ? 'page' : undefined}>Kids Zone</a>
-          <a href="/invisalign/" aria-current={currentPath === '/invisalign' ? 'page' : undefined}>Invisalign</a>
+          <a href={sitePath('/')} aria-current={isHomePage ? 'page' : undefined}>Home</a>
+          <a href={sitePath('/kids-zone/')} aria-current={currentPath === '/kids-zone' ? 'page' : undefined}>Kids Zone</a>
+          <a href={sitePath('/invisalign/')} aria-current={currentPath === '/invisalign' ? 'page' : undefined}>Invisalign</a>
           <ServicesDropdown />
-          <a href="/awards-achievements/" aria-current={currentPath === '/awards-achievements' ? 'page' : undefined}>Awards &amp; Achievements</a>
+          <a href={sitePath('/awards-achievements/')} aria-current={currentPath === '/awards-achievements' ? 'page' : undefined}>Awards &amp; Achievements</a>
           <AboutDropdown />
-          <a href={isHomePage ? '#testimonials' : '/#testimonials'}>Testimonials</a>
-          <a href="/contact/" aria-current={currentPath === '/contact' ? 'page' : undefined}>Contact</a>
+          <a href={isHomePage ? '#testimonials' : sitePath('/#testimonials')}>Testimonials</a>
+          <a href={sitePath('/contact/')} aria-current={currentPath === '/contact' ? 'page' : undefined}>Contact</a>
         </div>
-        <a className="site-parent-kids-brand" href="/kids-zone/" aria-label="Dr. Kishor’s Kids Zone">
+        <a className="site-parent-kids-brand" href={sitePath('/kids-zone/')} aria-label="Dr. Kishor’s Kids Zone">
           <img src={kidsZoneLogo} alt="Dr. Kishor’s Kids Zone" />
         </a>
       </nav>

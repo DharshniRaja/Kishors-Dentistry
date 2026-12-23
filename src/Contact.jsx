@@ -3,6 +3,7 @@ import './Contact.css'
 import SiteHeader from './SiteHeader'
 import footerDentistryLogo from './assets/footer-dentistry-logo.png'
 import footerKidsZoneLogo from './assets/footer-kids-zone-logo.png'
+import { sitePath } from './sitePath.js'
 
 const currentYear = new Date().getFullYear()
 
@@ -86,9 +87,9 @@ function ContactFooter({ year }) {
     <footer className="contact-footer">
       <div className="contact-footer-main">
         <div className="contact-footer-brands">
-          <a href="/" aria-label="Dr. Kishor’s Dentistry home"><img src={footerDentistryLogo} alt="Dr. Kishor’s Dentistry" /></a>
+          <a href={sitePath('/')} aria-label="Dr. Kishor’s Dentistry home"><img src={footerDentistryLogo} alt="Dr. Kishor’s Dentistry" /></a>
           <span aria-hidden="true" />
-          <a href="/kids-zone/" aria-label="Kids Zone"><img src={footerKidsZoneLogo} alt="Dr. Kishor’s Kids Zone" /></a>
+          <a href={sitePath('/kids-zone/')} aria-label="Kids Zone"><img src={footerKidsZoneLogo} alt="Dr. Kishor’s Kids Zone" /></a>
         </div>
         <div className="contact-footer-clinics">
           {clinics.map(({ city, address, phone, map }) => (
@@ -103,9 +104,9 @@ function ContactFooter({ year }) {
         <div className="contact-footer-bottom-links">
           <section>
             <h2>QUICK LINKS</h2>
-            <a href="/">Home</a>
-            <a href="/awards-achievements/">Awards &amp; Achievements</a>
-            <a href="/contact/">Contact Us</a>
+            <a href={sitePath('/')}>Home</a>
+            <a href={sitePath('/awards-achievements/')}>Awards &amp; Achievements</a>
+            <a href={sitePath('/contact/')}>Contact Us</a>
           </section>
           <section>
             <h2>OPENING HOURS</h2>
