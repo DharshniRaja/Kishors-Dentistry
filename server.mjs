@@ -8,6 +8,7 @@ const isProduction = process.argv.includes('--production')
 const port = Number(process.env.PORT) || 3000
 const host = process.env.HOST || '0.0.0.0'
 const distDirectory = path.join(projectRoot, 'dist')
+const basePath = '/Kishors-Dentistry'
 
 function loadEnvFile(fileName) {
   const filePath = path.join(projectRoot, fileName)
@@ -79,6 +80,14 @@ function sendJson(response, statusCode, payload) {
     'Cache-Control': 'no-store',
   })
   response.end(JSON.stringify(payload))
+}
+
+function sendNotFound(response) {
+  response.writeHead(404, {
+    'Content-Type': 'text/plain; charset=utf-8',
+    'Cache-Control': 'no-store',
+  })
+  response.end('Not Found')
 }
 
 async function readRequestBody(request) {
@@ -249,6 +258,12 @@ function serveProductionFile(request, response) {
     return
   }
 
+  if (requestedPath === basePath) {
+    requestedPath = '/'
+  } else if (requestedPath.startsWith(`${basePath}/`)) {
+    requestedPath = requestedPath.slice(basePath.length)
+  }
+
   const relativePath = requestedPath === '/' ? 'index.html' : requestedPath.slice(1)
   let filePath = path.resolve(distDirectory, relativePath)
   const distPrefix = `${distDirectory}${path.sep}`
@@ -262,6 +277,11 @@ function serveProductionFile(request, response) {
   }
 
   if (!fs.existsSync(filePath) || !fs.statSync(filePath).isFile()) {
+    if (path.extname(requestedPath)) {
+      sendNotFound(response)
+      return
+    }
+
     filePath = path.join(distDirectory, 'index.html')
   }
 
