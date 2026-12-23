@@ -12,5 +12,17 @@ export function getSitePathname() {
 export function sitePath(path = '/') {
   const baseUrl = import.meta.env.BASE_URL
   const normalizedPath = path.startsWith('/') ? path.slice(1) : path
-  return `${baseUrl}${normalizedPath}`
+
+  if (baseUrl === '/') {
+    return `/${normalizedPath}`
+  }
+
+  const [route, hash] = normalizedPath.split('#')
+  const normalizedRoute = route.replace(/\/+$/, '')
+
+  if (!normalizedRoute) {
+    return `${baseUrl}${hash ? `#${hash}` : ''}`
+  }
+
+  return `${baseUrl}?route=${encodeURIComponent(normalizedRoute)}${hash ? `#${hash}` : ''}`
 }
