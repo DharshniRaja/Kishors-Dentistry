@@ -1,0 +1,123 @@
+.site-service-item {
+  position: relative;
+}
+
+.site-service-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font: 500 14px Poppins, Helvetica, Arial, sans-serif;
+  letter-spacing: 0;
+  text-decoration: none;
+}
+
+.site-service-trigger:hover {
+  color: #78d6e5;
+}
+
+.site-service-chevron {
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.site-service-menu {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 2px);
+  left: 0;
+  display: block;
+  width: 240px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, .1);
+  list-style: none;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(5px);
+  transition: opacity .18s ease, transform .18s ease, visibility .18s ease;
+  visibility: hidden;
+}
+
+.site-service-item:hover > .site-service-menu,
+.site-service-item:focus-within > .site-service-menu {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+  visibility: visible;
+}
+
+.site-service-menu a.site-service-link {
+  display: block;
+  padding: 6px 20px;
+  color: #0c3092;
+  font: 500 13px/28px Poppins, Helvetica, Arial, sans-serif;
+  text-decoration: none;
+  transition: color .15s ease, background-color .15s ease;
+}
+
+.site-service-menu a.site-service-link:hover,
+.site-service-menu a.site-service-link:focus-visible {
+  background: #f3f5fa;
+  color: #1473c6;
+}
+
+.site-service-item:focus-within .site-service-trigger {
+  outline: 2px solid #78d6e5;
+  outline-offset: 4px;
+}
+
+.site-service-subitem {
+  position: relative;
+}
+
+.site-service-menu .site-service-submenu {
+  top: 0;
+  left: 100%;
+  transform: translateX(5px);
+}
+
+.site-service-subitem:hover > .site-service-submenu,
+.site-service-subitem:focus-within > .site-service-submenu {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(0);
+  visibility: visible;
+}
+
+.site-service-submenu-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-service-submenu-trigger::after {
+  width: 6px;
+  height: 6px;
+  border-top: 1.5px solid currentColor;
+  border-right: 1.5px solid currentColor;
+  content: '';
+  transform: rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-service-menu {
+    transition: none;
+  }
+
+  @media (max-width: 1100px) {
+    .site-service-trigger {
+      font-size: 12px;
+    }
+  }
+}

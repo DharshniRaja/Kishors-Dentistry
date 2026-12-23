@@ -1,0 +1,1173 @@
+.invisalign-page {
+  min-height: 100vh;
+  overflow: clip;
+  background: #fff;
+  color: #242424;
+  font-family: Montserrat, Arial, sans-serif;
+}
+
+.invisalign-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.invisalign-contact-strip {
+  display: flex;
+  height: 75px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 22px;
+  background: #fff;
+}
+
+.invisalign-contacts {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.invisalign-contacts a {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #0a216b;
+  text-decoration: none;
+}
+
+.invisalign-contacts a > span:last-child {
+  display: grid;
+  line-height: 1.4;
+}
+
+.invisalign-contacts small {
+  color: #151515;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.invisalign-contacts strong {
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.invisalign-phone-icon {
+  display: grid;
+  width: 21px;
+  height: 21px;
+  place-items: center;
+  border-radius: 2px;
+  background: #192b80;
+  color: #fff;
+  font-size: 12px;
+}
+
+.invisalign-appointment-link {
+  display: grid;
+  width: 190px;
+  height: 53px;
+  align-content: center;
+  border-radius: 8px;
+  background: #1473c6;
+  color: white;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.4;
+  text-align: right;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.invisalign-navigation {
+  display: flex;
+  height: 92px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 35px 0 20px;
+  background: #001b6c;
+  box-shadow: 0 7px 12px rgba(0, 0, 0, .16);
+}
+
+.invisalign-brand {
+  display: flex;
+  width: 210px;
+  flex: 0 0 210px;
+  align-items: center;
+}
+
+.invisalign-brand img {
+  width: 100%;
+}
+
+.invisalign-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 1.55vw, 22px);
+}
+
+.invisalign-nav-links a {
+  color: #fff;
+  font-family: Poppins, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.invisalign-nav-links a:hover {
+  color: #78d6e5;
+}
+
+.invisalign-kids-logo img {
+  display: block;
+  width: 120px;
+  max-height: 66px;
+  object-fit: contain;
+}
+
+.invisalign-hero {
+  height: min(737px, 100vh);
+  min-height: 560px;
+  background-color: #07194f;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.invisalign-stats {
+  display: grid;
+  min-height: 80px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: center;
+  padding: 10px 24px;
+  background: #c5d5ef;
+}
+
+.invisalign-stat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #11256a;
+}
+
+.invisalign-stat-icon {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.invisalign-stat > span:last-child {
+  display: grid;
+  gap: 1px;
+}
+
+.invisalign-stat strong {
+  font-size: 19px;
+  line-height: 1.1;
+}
+
+.invisalign-stat small {
+  color: #242424;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.invisalign-feature {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  overflow: hidden;
+}
+
+.invisalign-center {
+  min-height: 451px;
+  padding: 40px 0;
+  background: #fff;
+}
+
+.invisalign-feature-copy {
+  position: relative;
+  z-index: 1;
+  width: min(100% - 48px, 610px);
+  justify-self: center;
+}
+
+.invisalign-feature-copy h1,
+.invisalign-feature-copy h2 {
+  margin: 0 0 42px;
+  color: #282828;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(34px, 3.2vw, 49px);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.invisalign-feature-copy p {
+  margin: 0 0 24px;
+  color: #666;
+  font-size: 18px;
+  line-height: 2.2;
+}
+
+.invisalign-feature > img {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.invisalign-motion-ready .invisalign-scroll-reveal {
+  opacity: 0;
+  transition: opacity 1000ms ease-in-out, transform 1000ms ease-in-out;
+}
+
+.invisalign-motion-ready .invisalign-reveal-right {
+  transform: translateX(5%);
+}
+
+.invisalign-motion-ready .invisalign-reveal-left {
+  transform: translateX(-5%);
+  transition-duration: 1400ms;
+}
+
+.invisalign-motion-ready .invisalign-scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.invisalign-center > img {
+  height: 420px;
+  border-left: 35px solid #388cf2;
+  border-bottom-left-radius: 185px 55%;
+  object-position: center;
+  box-shadow: 0 18px 34px rgba(25, 62, 120, .16);
+}
+
+.invisalign-pricing {
+  min-height: 795px;
+  grid-template-columns: 1fr 1fr;
+  padding: 0;
+  background: #c6d6f1;
+}
+
+.invisalign-pricing > img {
+  height: 550px;
+  border-right: 35px solid #388cf2;
+  border-bottom-right-radius: 180px 50%;
+}
+
+.invisalign-pricing .invisalign-feature-copy {
+  width: min(100% - 100px, 520px);
+}
+
+.invisalign-pricing .invisalign-feature-copy h2 {
+  margin-bottom: 42px;
+}
+
+.invisalign-primary-button {
+  display: inline-flex;
+  min-width: 220px;
+  min-height: 68px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  border-radius: 40px;
+  background: #1379c6;
+  color: #fff;
+  font-size: 17px;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.invisalign-primary-button:hover,
+.invisalign-discover a:hover {
+  transform: translateY(-2px);
+  background: #0b5da0;
+}
+
+.invisalign-plans {
+  position: relative;
+  min-height: 1110px;
+  padding: 70px max(5vw, 32px) 42px;
+  overflow: hidden;
+  background-color: #eef3fb;
+}
+
+.invisalign-plans::before {
+  position: absolute;
+  inset: 0;
+  background-image: var(--plans-image);
+  background-position: right 0 top -60px;
+  background-repeat: no-repeat;
+  background-size: min(52vw, 690px) auto;
+  content: "";
+  opacity: .9;
+  pointer-events: none;
+}
+
+.invisalign-plans-heading,
+.invisalign-plan-grid,
+.invisalign-discover {
+  position: relative;
+  z-index: 1;
+}
+
+.invisalign-plans-heading {
+  max-width: 770px;
+  margin: 0 auto 62px;
+  text-align: center;
+}
+
+.invisalign-plans-heading h2 {
+  margin: 0 0 20px;
+  color: #282828;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(36px, 3.1vw, 48px);
+}
+
+.invisalign-plans-heading sup {
+  font-size: .45em;
+}
+
+.invisalign-plans-heading p {
+  margin: 0;
+  color: #858585;
+  font-size: 20px;
+  line-height: 2;
+}
+
+.invisalign-plan-grid {
+  display: grid;
+  max-width: 1120px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 62px 38px;
+  margin: 0 auto;
+}
+
+.invisalign-plan {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 18px;
+}
+
+.invisalign-check {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  border-radius: 50%;
+  background: #d3e6fb;
+  color: #3989db;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.invisalign-plan h3 {
+  margin: 7px 0 20px;
+  color: #252525;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.invisalign-plan p {
+  margin: 0;
+  color: #888;
+  font-size: 18px;
+  line-height: 2.1;
+}
+
+.invisalign-discover {
+  display: flex;
+  max-width: 1120px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 70px auto 0;
+}
+
+.invisalign-discover h2 {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 30px;
+}
+
+.invisalign-discover a {
+  display: inline-flex;
+  min-width: 185px;
+  min-height: 56px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 30px;
+  background: #1379c6;
+  color: #fff;
+  font-size: 16px;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.invisalign-consultation {
+  display: grid;
+  min-height: 678px;
+  place-items: center;
+  padding: 15px 24px;
+  background-color: #1b337c;
+  background-image: linear-gradient(rgba(6, 25, 88, .9), rgba(6, 25, 88, .9)), var(--consultation-image);
+  background-position: center;
+  background-size: cover;
+}
+
+.invisalign-consultation-card {
+  display: grid;
+  width: min(1114px, 100%);
+  min-height: 565px;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  padding: 16px 20px 36px;
+  border-radius: 0 0 40px 40px;
+  background: #fff;
+}
+
+.invisalign-consultation-copy {
+  padding: 0 0 0 0;
+}
+
+.invisalign-diamond-label {
+  display: flex;
+  min-height: 116px;
+  align-items: center;
+  gap: 18px;
+  margin: 0 0 16px;
+  padding: 10px 20px;
+  border-radius: 62px;
+  background: #1b3077;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+.invisalign-diamond-label span {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+  color: #10246b;
+  font-size: 27px;
+}
+
+.invisalign-consultation-copy h2 {
+  margin: 12px 0 26px;
+  color: #333;
+  font-size: clamp(40px, 4vw, 61px);
+  font-weight: 500;
+  line-height: .99;
+}
+
+.invisalign-consultation-copy h2 em {
+  color: #3973eb;
+  font-style: normal;
+}
+
+.invisalign-consultation-copy hr {
+  width: 75%;
+  margin: 30px 0 32px;
+  border: 0;
+  border-top: 1px solid #333;
+}
+
+.invisalign-consultation-copy > p:last-child {
+  max-width: 490px;
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.invisalign-booking-form {
+  display: flex;
+  align-self: start;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 390px;
+  padding: 22px 26px;
+  border: 2px solid #2274b8;
+  border-radius: 17px;
+  background: #1b3077;
+}
+
+.invisalign-booking-form h3 {
+  margin: 0 0 2px;
+  color: #fff;
+  font-size: 31px;
+  font-weight: 600;
+}
+
+.invisalign-booking-form input,
+.invisalign-booking-form select {
+  width: 100%;
+  height: 68px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 13px;
+  background: #fff;
+  color: #202020;
+  font: inherit;
+  font-size: 16px;
+}
+
+.invisalign-form-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.invisalign-booking-form button {
+  align-self: flex-end;
+  min-width: 135px;
+  min-height: 47px;
+  border: 2px solid #fff;
+  border-radius: 28px;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.invisalign-benefits {
+  min-height: 980px;
+  padding: 54px 24px 32px;
+  background: #fff;
+}
+
+.invisalign-benefits-layout {
+  display: grid;
+  max-width: 1024px;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: 78px;
+  margin: 0 auto;
+}
+
+.invisalign-benefits-copy h2 {
+  margin: 0 0 36px;
+  padding-left: 24px;
+  border-left: 6px solid #1b2f80;
+  color: #303030;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.invisalign-benefits-copy > p {
+  margin: 0 0 20px;
+  color: #696969;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+.invisalign-benefits-copy h3 {
+  margin: 18px 0 34px;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.invisalign-benefits-copy ul {
+  display: grid;
+  gap: 22px;
+  margin: 0;
+  padding: 0 0 0 44px;
+  list-style: none;
+}
+
+.invisalign-benefits-copy li {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.invisalign-benefits-copy li span {
+  display: grid;
+  width: 25px;
+  height: 25px;
+  flex: 0 0 25px;
+  place-items: center;
+  border-radius: 50%;
+  background: #1379c6;
+  color: #fff;
+  font-size: 16px;
+}
+
+.invisalign-benefits-layout > img {
+  width: 100%;
+  max-width: 430px;
+  justify-self: end;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, .2);
+}
+
+.invisalign-disclaimer {
+  max-width: 1024px;
+  margin: 52px auto 0;
+  padding-top: 26px;
+  border-top: 1px solid #d5d5d5;
+}
+
+.invisalign-disclaimer h3 {
+  margin: 0 0 10px;
+  font-size: 21px;
+}
+
+.invisalign-disclaimer p {
+  margin: 0;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.invisalign-footer {
+  border-top: 7px solid #08a3d0;
+  background: #061b68;
+  color: #fff;
+}
+
+.invisalign-footer-main {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 32px 28px 20px;
+}
+
+.invisalign-footer-brands {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 38px;
+  margin-bottom: 30px;
+}
+
+.invisalign-footer-brands img {
+  display: block;
+  width: auto;
+  max-width: 210px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.invisalign-footer-brands > span {
+  width: 1px;
+  height: 55px;
+  background: rgba(255, 255, 255, .4);
+}
+
+.invisalign-footer-clinics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, .2);
+}
+
+.invisalign-footer-clinics article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+}
+
+.invisalign-footer-clinics h2,
+.invisalign-footer-links h2 {
+  margin: 0 0 7px;
+  color: #e7ae13;
+  font-family: Outfit, sans-serif;
+  font-size: 16px;
+}
+
+.invisalign-footer-clinics p,
+.invisalign-footer-clinics a,
+.invisalign-footer-links a,
+.invisalign-footer-links p,
+.invisalign-footer-links span {
+  margin: 0;
+  color: #fff;
+  font-family: Outfit, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+.invisalign-footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 56px;
+  padding: 28px 24px 10px;
+}
+
+.invisalign-footer-links section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.invisalign-footer-bottom {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 max(calc((100vw - 1260px) / 2), 24px);
+  background: #06144f;
+}
+
+.invisalign-footer-bottom p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.invisalign-footer-bottom a {
+  color: #fff;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+.invisalign-floating-call {
+  position: fixed;
+  z-index: 15;
+  bottom: 22px;
+  left: 20px;
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  border-radius: 8px;
+  background: #ffba08;
+  color: #112b75;
+  font-size: 28px;
+  text-decoration: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 1100px) {
+  .invisalign-brand {
+    width: 165px;
+    flex-basis: 165px;
+  }
+
+  .invisalign-kids-logo img {
+    width: 90px;
+  }
+
+  .invisalign-nav-links {
+    gap: 10px;
+  }
+
+  .invisalign-nav-links a {
+    font-size: 12px;
+  }
+
+  .invisalign-feature-copy p,
+  .invisalign-plan p {
+    font-size: 16px;
+    line-height: 1.9;
+  }
+
+  .invisalign-benefits-layout {
+    gap: 38px;
+  }
+}
+
+@media (max-width: 760px) {
+  .invisalign-contact-strip {
+    height: auto;
+    min-height: 58px;
+    padding: 8px 12px;
+  }
+
+  .invisalign-contacts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px 12px;
+  }
+
+  .invisalign-contacts a {
+    gap: 7px;
+  }
+
+  .invisalign-contacts small {
+    font-size: 10px;
+  }
+
+  .invisalign-contacts strong {
+    font-size: 10px;
+  }
+
+  .invisalign-phone-icon {
+    width: 18px;
+    height: 18px;
+    font-size: 10px;
+  }
+
+  .invisalign-appointment-link {
+    width: 100px;
+    height: 42px;
+    margin-left: 8px;
+    font-size: 9px;
+  }
+
+  .invisalign-navigation {
+    height: auto;
+    min-height: 65px;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 9px 14px;
+  }
+
+  .invisalign-brand {
+    width: 145px;
+    flex-basis: 145px;
+  }
+
+  .invisalign-kids-logo img {
+    width: 76px;
+    max-height: 48px;
+  }
+
+  .invisalign-nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 16px;
+    overflow-x: auto;
+    padding: 3px 0 4px;
+  }
+
+  .invisalign-nav-links a {
+    flex: 0 0 auto;
+    font-size: 11px;
+  }
+
+  .invisalign-hero {
+    height: min(128vw, 610px);
+    min-height: 390px;
+    background-position: 45% center;
+  }
+
+  .invisalign-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 4px;
+    padding: 18px 12px;
+  }
+
+  .invisalign-stat {
+    justify-content: flex-start;
+    padding-left: 8px;
+  }
+
+  .invisalign-stat-icon {
+    font-size: 20px;
+  }
+
+  .invisalign-stat strong {
+    font-size: 16px;
+  }
+
+  .invisalign-stat small {
+    font-size: 10px;
+  }
+
+  .invisalign-feature {
+    grid-template-columns: 1fr;
+  }
+
+  .invisalign-center {
+    min-height: 0;
+    padding: 45px 20px 28px;
+  }
+
+  .invisalign-feature-copy,
+  .invisalign-pricing .invisalign-feature-copy {
+    width: 100%;
+  }
+
+  .invisalign-feature-copy h1,
+  .invisalign-feature-copy h2 {
+    margin-bottom: 20px;
+    font-size: 34px;
+  }
+
+  .invisalign-feature-copy p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .invisalign-feature > img,
+  .invisalign-center > img {
+    height: auto;
+    max-height: 390px;
+    margin-top: 10px;
+    border-left-width: 18px;
+    border-bottom-left-radius: 95px 40%;
+  }
+
+  .invisalign-pricing {
+    min-height: 0;
+    padding: 35px 20px 45px;
+  }
+
+  .invisalign-pricing > img {
+    order: 2;
+    margin-top: 22px;
+    border-right-width: 18px;
+    border-bottom-right-radius: 95px 40%;
+  }
+
+  .invisalign-pricing .invisalign-feature-copy {
+    order: 1;
+  }
+
+  .invisalign-pricing .invisalign-feature-copy h2 {
+    margin-bottom: 20px;
+  }
+
+  .invisalign-primary-button {
+    min-width: 185px;
+    min-height: 55px;
+    font-size: 15px;
+  }
+
+  .invisalign-plans {
+    min-height: 0;
+    padding: 50px 20px 42px;
+  }
+
+  .invisalign-plans::before {
+    background-position: right top;
+    background-size: 78vw auto;
+    opacity: .3;
+  }
+
+  .invisalign-plans-heading {
+    margin-bottom: 38px;
+  }
+
+  .invisalign-plans-heading h2 {
+    font-size: 34px;
+  }
+
+  .invisalign-plans-heading p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .invisalign-plan-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .invisalign-plan {
+    grid-template-columns: 38px 1fr;
+    gap: 14px;
+  }
+
+  .invisalign-check {
+    width: 36px;
+    height: 36px;
+    font-size: 22px;
+  }
+
+  .invisalign-plan h3 {
+    margin: 4px 0 10px;
+    font-size: 18px;
+  }
+
+  .invisalign-plan p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .invisalign-discover {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    margin-top: 40px;
+  }
+
+  .invisalign-discover h2 {
+    font-size: 26px;
+  }
+
+  .invisalign-consultation {
+    min-height: 0;
+    padding: 22px 14px;
+  }
+
+  .invisalign-consultation-card {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    min-height: 0;
+    padding: 14px 14px 22px;
+    border-radius: 0 0 30px 30px;
+  }
+
+  .invisalign-diamond-label {
+    min-height: 80px;
+    gap: 12px;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .invisalign-diamond-label span {
+    width: 38px;
+    height: 38px;
+    flex-basis: 38px;
+  }
+
+  .invisalign-consultation-copy h2 {
+    margin: 12px 0 18px;
+    font-size: 46px;
+  }
+
+  .invisalign-consultation-copy hr {
+    margin: 20px 0;
+  }
+
+  .invisalign-consultation-copy > p:last-child {
+    font-size: 16px;
+  }
+
+  .invisalign-booking-form {
+    gap: 11px;
+    min-height: 0;
+    padding: 17px 14px;
+  }
+
+  .invisalign-booking-form h3 {
+    font-size: 25px;
+  }
+
+  .invisalign-form-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .invisalign-booking-form input,
+  .invisalign-booking-form select {
+    height: 54px;
+    font-size: 14px;
+  }
+
+  .invisalign-benefits {
+    min-height: 0;
+    padding: 46px 20px 28px;
+  }
+
+  .invisalign-benefits-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .invisalign-benefits-copy h2 {
+    margin-bottom: 24px;
+    padding-left: 15px;
+    font-size: 21px;
+  }
+
+  .invisalign-benefits-copy > p {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .invisalign-benefits-copy h3 {
+    margin: 15px 0 22px;
+    font-size: 24px;
+  }
+
+  .invisalign-benefits-copy ul {
+    gap: 17px;
+    padding-left: 8px;
+  }
+
+  .invisalign-benefits-copy li {
+    gap: 14px;
+    font-size: 15px;
+  }
+
+  .invisalign-benefits-layout > img {
+    width: min(100%, 430px);
+    justify-self: center;
+  }
+
+  .invisalign-disclaimer {
+    margin-top: 34px;
+  }
+
+  .invisalign-disclaimer p {
+    font-size: 12px;
+  }
+
+  .invisalign-footer-main {
+    padding: 28px 18px 16px;
+  }
+
+  .invisalign-footer-brands {
+    gap: 16px;
+  }
+
+  .invisalign-footer-brands img {
+    max-width: 130px;
+    height: 52px;
+  }
+
+  .invisalign-footer-clinics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 18px;
+  }
+
+  .invisalign-footer-clinics h2 {
+    font-size: 13px;
+  }
+
+  .invisalign-footer-clinics p,
+  .invisalign-footer-clinics a {
+    font-size: 12px;
+  }
+
+  .invisalign-footer-links {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 24px 0 10px;
+  }
+
+  .invisalign-floating-call {
+    bottom: 14px;
+    left: 14px;
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .invisalign-page *,
+  .invisalign-page *::before,
+  .invisalign-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
